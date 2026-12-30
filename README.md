@@ -3,8 +3,8 @@ An open source tool that creates a localhost website that is connected to a ngro
 
 # How To Use
 run these commands :-
-1. git clone https://github.com/MR-SHERA-H4CK3RS/DoMySearch.git
-2. cd DoMySearch
+1. git clone https://github.com/MR-SHERA-H4CK3RS/D4RK-TR4CE.git
+2. cd D4RK-TR4CE
 3. pip install -r requirements.txt
 4. PORT=8000 TRUSTED_PROXY_COUNT=1 SHOW_VISITOR_IP=1 python3 main.py
 5. Open Another Session and Run "ngrok http 8000"
